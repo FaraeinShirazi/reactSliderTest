@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+.main__card{
+    @apply
+        w-full
+        h-[100dvh]
+    ;
+}
